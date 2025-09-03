@@ -1,0 +1,77 @@
+/* Reset and Base Styling */
+/* Custom Styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1, h2 {
+  font-weight: bold;
+}
+
+#hero .carousel-item img {
+  height: 500px;
+  object-fit: cover;
+}
+
+.card {
+  background-color: #f8f9fa;
+  border: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+/* Contact Buttons */
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-buttons .btn {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+  background-color: #25D366;
+  color: white;
+  border: none;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1ebe5b;
+}
+
+/* Email Button */
+.email-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.email-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive tweak */
+@media (max-width: 500px) {
+  .contact-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-buttons .btn {
+    width: 90%;
+    margin-bottom: 10px;
+  }
+}
